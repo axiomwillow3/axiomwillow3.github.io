@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜘蛛体育直播在线看_高清赛事直播平台_足球篮球实时观看</title>
+<meta name="description" content="蜘蛛体育直播在线看，提供足球、篮球、网球等热门赛事高清直播与实时比分，覆盖英超、NBA、中超等联赛，多终端流畅观看，赛前预告与赛后数据一站获取。">
+<meta name="keywords" content="蜘蛛体育直播在线看,体育直播,足球直播,篮球直播,高清赛事">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zhizhusports.example/">
+<meta property="og:title" content="蜘蛛体育直播在线看_高清赛事直播平台">
+<meta property="og:description" content="蜘蛛体育直播在线看，热门赛事高清直播、实时比分与专业赛事解析一站获取。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蜘蛛体育直播在线看",
+  "url": "https://www.zhizhusports.example/",
+  "description": "蜘蛛体育直播在线看，提供足球、篮球等热门赛事高清直播与实时比分。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "蜘蛛体育",
+    "logo": "https://www.zhizhusports.example/logo.png"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#0f5ba8;
+    --brand-2:#1aa7c9;
+    --accent:#f2a11b;
+    --ink:#16263a;
+    --ink-2:#3d5470;
+    --muted:#6b8199;
+    --line:#dfe8f1;
+    --bg:#f4f8fc;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(18,52,90,.09);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4em;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;
+    padding:.7em 1.5em;border-radius:999px;font-size:.95rem;font-weight:600;
+    transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+    font-family:inherit;
+  }
+  .btn:hover{background:#0b4a8a;transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,91,168,.28);}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);}
+  .btn.ghost:hover{background:rgba(15,91,168,.08);color:#0b4a8a;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem;}
+  .logo{
+    font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+    background:linear-gradient(95deg,var(--brand),var(--brand-2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    white-space:nowrap;
+  }
+  nav.main ul{
+    display:flex;gap:1.6rem;list-style:none;margin:0;padding:0;
+  }
+  nav.main a{
+    font-size:.95rem;color:var(--ink-2);font-weight:500;padding:.4em 0;
+    position:relative;transition:color .2s;
+  }
+  nav.main a::after{
+    content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+    background:var(--brand-2);transition:width .25s ease;border-radius:2px;
+  }
+  nav.main a:hover,nav.main a:focus-visible{color:var(--brand);}
+  nav.main a:hover::after{width:100%;}
+  .bar-tools{display:flex;align-items:center;gap:.8rem;}
+  .menu-toggle{
+    display:none;background:transparent;border:1.5px solid var(--line);
+    border-radius:10px;width:42px;height:42px;cursor:pointer;
+    align-items:center;justify-content:center;flex-direction:column;gap:4px;
+  }
+  .menu-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s;}
+  .menu-toggle.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .menu-toggle.open span:nth-child(2){opacity:0;}
+  .menu-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#0b3f77,#0f5ba8 45%,#1aa7c9);
+    padding:4.6rem 0 4rem;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-12%;top:-30%;width:60vw;height:60vw;
+    background:radial-gradient(circle,rgba(255,255,255,.16),transparent 62%);
+    pointer-events:none;
+  }
+  .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:2;}
+  .hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);margin-bottom:.5em;letter-spacing:.5px;}
+  .hero h1 em{font-style:normal;color:#ffd479;}
+  .hero p.lead{font-size:1.05rem;color:#e2eefb;max-width:34em;}
+  .hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .hero-actions .btn{background:var(--accent);color:#2b1c00;}
+  .hero-actions .btn:hover{background:#ffb533;box-shadow:0 8px 20px rgba(242,161,27,.35);}
+  .hero-actions .btn.ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+  .hero-actions .btn.ghost:hover{background:rgba(255,255,255,.22);}
+  .hero-figure{
+    border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 48px rgba(4,26,54,.4);
+    border:1px solid rgba(255,255,255,.25);
+  }
+  .hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap;}
+  .hero-stats b{display:block;font-size:1.5rem;color:#ffd479;}
+  .hero-stats span{font-size:.85rem;color:#cfe3f7;}
+
+  /* Sections */
+  section{padding:3.6rem 0;}
+  section:nth-of-type(even){background:#fff;}
+  .sec-head{max-width:44rem;margin-bottom:2.2rem;}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+    color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+  }
+  .sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--ink);}
+  .sec-head p{color:var(--muted);margin:0;}
+
+  /* Cards grid */
+  .grid{display:grid;gap:1.4rem;}
+  .grid.g3{grid-template-columns:repeat(3,1fr);}
+  .grid.g2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(18,52,90,.14);border-color:#c7dcf2;}
+  .card .ico{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,rgba(26,167,201,.16),rgba(15,91,168,.16));
+    color:var(--brand);font-weight:800;font-size:1.15rem;margin-bottom:.9rem;
+  }
+  .card h3{font-size:1.1rem;}
+  .card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.8rem;}
+  .card .tag{
+    align-self:flex-start;font-size:.75rem;color:var(--brand);
+    background:rgba(26,167,201,.12);padding:.2em .8em;border-radius:999px;font-weight:600;
+  }
+
+  /* Schedule / list */
+  .filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.45em 1.1em;border-radius:999px;cursor:pointer;font-size:.88rem;font-family:inherit;
+    transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .match-list{display:grid;gap:1rem;}
+  .match{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:1.1rem 1.3rem;display:grid;
+    grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:center;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .match:hover{border-color:#b9d4ee;box-shadow:var(--shadow);}
+  .match .time{font-weight:700;color:var(--brand);font-size:.9rem;min-width:4.4em;}
+  .match .teams{font-weight:600;color:var(--ink);font-size:1rem;}
+  .match .teams small{display:block;font-weight:400;color:var(--muted);font-size:.82rem;margin-top:.15rem;}
+  .match .live{
+    font-size:.78rem;font-weight:700;color:#c0271f;background:#ffeceb;
+    padding:.25em .9em;border-radius:999px;white-space:nowrap;
+  }
+  .match .up{font-size:.78rem;color:var(--muted);white-space:nowrap;}
+  .empty{color:var(--muted);text-align:center;padding:2rem;display:none;}
+
+  /* About / split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0;}
+  .checklist li{padding-left:1.8em;position:relative;margin-bottom:.6rem;color:var(--ink-2);font-size:.95rem;}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800;
+  }
+
+  /* Articles */
+  .article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;}
+  .article-card:hover{transform:translateY(-4px);}
+  .article-card img{aspect-ratio:16/9;object-fit:cover;}
+  .article-body{padding:1.3rem;flex:1;display:flex;flex-direction:column;}
+  .article-body h3{font-size:1.05rem;}
+  .article-body p{font-size:.92rem;color:var(--ink-2);}
+  .article-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.8rem;font-size:.82rem;color:var(--muted);}
+  .like{
+    background:none;border:1px solid var(--line);border-radius:999px;
+    padding:.25em .8em;cursor:pointer;font-family:inherit;font-size:.82rem;
+    color:var(--ink-2);transition:.2s;display:inline-flex;gap:.3em;align-items:center;
+  }
+  .like:hover{border-color:#f2a11b;color:#a76a00;}
+  .like.liked{background:#fff3dd;border-color:#f2a11b;color:#a76a00;font-weight:700;}
+
+  /* FAQ */
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+    padding:1.15rem 0;font-size:1.02rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q .arrow{transition:transform .25s;color:var(--brand-2);font-size:.9rem;}
+  .faq-item.open .arrow{transform:rotate(180deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem;}
+  .faq-item.open .faq-a{max-height:420px;}
+  .faq-a p{padding-bottom:1.1rem;margin:0;}
+
+  /* CTA band */
+  .band{
+    background:linear-gradient(120deg,#0b3f77,#0f5ba8 55%,#1aa7c9);
+    color:#fff;border-radius:22px;padding:2.8rem;text-align:center;
+    box-shadow:0 24px 48px rgba(9,48,90,.28);
+  }
+  .band h2{font-size:clamp(1.4rem,2.8vw,2rem);}
+  .band p{color:#dce9f7;max-width:38rem;margin:0 auto 1.5rem;}
+  .band .btn{background:var(--accent);color:#2b1c00;}
+  .band .btn:hover{background:#ffb533;}
+
+  /* Footer */
+  footer.site{background:#0d2138;color:#b7c8da;padding:3rem 0 1.5rem;font-size:.9rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+  footer.site h4{color:#fff;font-size:.98rem;margin-bottom:1rem;}
+  footer.site a{color:#b7c8da;transition:color .2s;}
+  footer.site a:hover{color:#fff;}
+  footer.site ul{list-style:none;padding:0;margin:0;}
+  footer.site li{margin-bottom:.55rem;}
+  .foot-logo{
+    font-size:1.25rem;font-weight:800;color:#fff;margin-bottom:.7rem;display:block;
+  }
+  .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:1.3rem;text-align:center;color:#8296ab;font-size:.82rem;}
+
+  /* Toast & back to top */
+  #toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.5rem);
+    background:#0d2138;color:#fff;padding:.7em 1.4em;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+    box-shadow:0 10px 24px rgba(0,0,0,.3);white-space:nowrap;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+    box-shadow:0 8px 20px rgba(15,91,168,.35);
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:#0b4a8a;}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:2rem;}
+    .hero-figure{max-width:560px;}
+    .grid.g3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:820px){
+    nav.main{
+      position:absolute;top:68px;left:0;right:0;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;transition:max-height .35s ease;
+    }
+    nav.main.open{max-height:360px;}
+    nav.main ul{flex-direction:column;gap:0;padding:.5rem 0;}
+    nav.main li{border-top:1px solid var(--line);}
+    nav.main a{display:block;padding:.95rem 6vw;}
+    .menu-toggle{display:flex;}
+    .split{grid-template-columns:1fr;}
+    .match{grid-template-columns:1fr;gap:.5rem;}
+    .match .time{min-width:0;}
+  }
+  @media (max-width:640px){
+    section{padding:2.6rem 0;}
+    .grid.g3,.grid.g2{grid-template-columns:1fr;}
+    .hero{padding:3rem 0 2.6rem;}
+    .hero-stats{gap:1.2rem;}
+    .band{padding:2rem 1.3rem;border-radius:16px;}
+    .foot-grid{grid-template-columns:1fr;}
+    .bar{height:62px;}
+    nav.main{top:62px;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a href="#top" class="logo" aria-label="蜘蛛体育直播在线看首页">蜘蛛体育直播在线看</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#live">热门直播</a></li>
+        <li><a href="#schedule">赛程预告</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#insight">赛事解读</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="bar-tools">
+      <a href="#live" class="btn" style="padding:.55em 1.2em;font-size:.88rem;">进入直播</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#ffd479;">SPORTS LIVE STREAMING</span>
+        <h1 id="heroTitle">蜘蛛体育直播在线看，<em>高清赛事</em>不错过每一秒</h1>
+        <p class="lead">足球、篮球、网球、排球等热门赛事实时呈现，赛前预告、即时比分、赛后数据一站汇聚。打开蜘蛛体育直播在线看，无论身在何处，都能与现场同频，感受每一次进球的呐喊与绝杀的紧张。</p>
+        <div class="hero-actions">
+          <a href="#live" class="btn">立即观看直播</a>
+          <a href="#schedule" class="btn ghost">查看今日赛程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>24 小时</b><span>全天候直播服务</span></div>
+          <div><b>8 大项目</b><span>足球篮球网球全覆盖</span></div>
+          <div><b>1080P</b><span>高清流畅画质</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=80" alt="蜘蛛体育直播在线看平台呈现的夜间足球赛事现场" loading="eager" width="900" height="560">
+      </div>
+    </div>
+  </section>
+
+  <!-- Live cards -->
+  <section id="live" aria-labelledby="liveTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">热门直播</span>
+        <h2 id="liveTitle">正在进行的精彩赛事</h2>
+        <p>蜘蛛体育直播在线看精选当日焦点对决，覆盖国内外主流联赛与杯赛，点击即可进入对应赛事直播间，实时跟进比分与解说。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">足</div>
+          <h3>英超焦点战 · 强强对话</h3>
+          <p>两支争冠热门正面交锋，中场对抗与边路突击将成为胜负手。蜘蛛体育直播在线看带来全场解说与关键数据追踪。</p>
+          <span class="tag">足球 · 高清直播</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">篮</div>
+          <h3>NBA 常规赛 · 西部之争</h3>
+          <p>外线火力与内线护框的博弈，第四节决胜时刻往往决定走向。直播间同步更新球员得分与犯规数据。</p>
+          <span class="tag">篮球 · 实时比分</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">网</div>
+          <h3>网球巡回赛 · 硬地激战</h3>
+          <p>底线相持与发球局的较量，节奏变化频繁。蜘蛛体育直播在线看提供多机位视角，细看每一次落点。</p>
+          <span class="tag">网球 · 多视角</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">排</div>
+          <h3>排球联赛 · 攻防往返</h3>
+          <p>快速轮转与拦网判断考验团队默契，局末关键球更能体现心理素质，直播间实时呈现技术统计。</p>
+          <span class="tag">排球 · 团队竞技</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">乒</div>
+          <h3>乒乓球公开赛 · 快攻对决</h3>
+          <p>前三板与相持段的技术细节决定得分走势，慢镜头回放帮助看清旋转与落点变化。</p>
+          <span class="tag">乒乓球 · 技术回放</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">综</div>
+          <h3>综合赛事 · 全天候放送</h3>
+          <p>从田径到游泳，从羽毛球到赛车，蜘蛛体育直播在线看持续丰富赛事品类，满足不同观众的观看偏好。</p>
+          <span class="tag">综合 · 全天候</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">赛程预告</span>
+        <h2 id="scheduleTitle">今日赛事时间表</h2>
+        <p>按项目快速筛选，提前安排观看时间。蜘蛛体育直播在线看会在开赛前提醒重点对决，避免错过精彩瞬间。</p>
+      </div>
+      <div class="filters" role="group" aria-label="赛事项目筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="football">足球</button>
+        <button class="chip" data-filter="basketball">篮球</button>
+        <button class="chip" data-filter="tennis">网球</button>
+        <button class="chip" data-filter="other">综合</button>
+      </div>
+      <div class="match-list" id="matchList">
+        <div class="match" data-cat="football">
+          <span class="time">19:30</span>
+          <span class="teams">海港联队 vs 北城竞技<small>英格兰超级联赛 · 第 16 轮</small></span>
+          <span class="live">直播中</span>
+        </div>
+        <div class="match" data-cat="basketball">
+          <span class="time">20:00</span>
+          <span class="teams">西岸雷霆 vs 东岸猛虎<small>NBA 常规赛 · 西部赛区</small></span>
+          <span class="live">直播中</span>
+        </div>
+        <div class="match" data-cat="tennis">
+          <span class="time">21:15</span>
+          <span class="teams">林澈 vs 迪亚洛<small>硬地巡回赛 · 男单半决赛</small></span>
+          <span class="up">即将开始</span>
+        </div>
+        <div class="match" data-cat="football">
+          <span class="time">22:00</span>
+          <span class="teams">南湾城 vs 金桥联<small>中超联赛 · 第 28 轮</small></span>
+          <span class="up">即将开始</span>
+        </div>
+        <div class="match" data-cat="other">
+          <span class="time">23:30</span>
+          <span class="teams">东京蓝浪 vs 首尔火花<small>排球联赛 · 东亚区</small></span>
+          <span class="up">即将开始</span>
+        </div>
+        <div class="match" data-cat="basketball">
+          <span class="time">次日 09:00</span>
+          <span class="teams">湖岸先锋 vs 山城雄鹰<small>NBA 常规赛 · 东部赛区</small></span>
+          <span class="up">即将开始</span>
+        </div>
+      </div>
+      <p class="empty" id="emptyTip">当前筛选下暂无赛事，试试其他项目分类。</p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">平台特色</span>
+        <h2 id="featuresTitle">为什么选择蜘蛛体育直播在线看</h2>
+        <p>围绕观看体验打磨每一个细节，从画质到延迟，从界面到互动，让体育直播回归纯粹的观赛乐趣。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>为体育迷设计的高清直播体验</h3>
+          <p>蜘蛛体育直播在线看采用自适应码率技术，在网络波动时自动调节清晰度，尽量保持画面连续。直播间内提供比分条、技术统计与赛事时间轴，帮助观众快速掌握比赛进程，不必在多个页面之间来回切换。</p>
+          <ul class="checklist">
+            <li>自适应画质，移动端与桌面端均可流畅观看</li>
+            <li>实时比分与关键事件提示，赛况一目了然</li>
+            <li>多项目分类导航，足球篮球网球快速直达</li>
+            <li>赛前预告与赛后回顾，完整覆盖赛事周期</li>
+            <li>页面轻量加载，减少等待时间与流量消耗</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=80" alt="观众通过蜘蛛体育直播在线看观看体育赛事直播" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight articles -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">赛事解读</span>
+        <h2 id="insightTitle">赛前观察与观赛指南</h2>
+        <p>赛季推进到关键阶段，战术调整与阵容轮换成为讨论焦点。以下内容帮助你在观看蜘蛛体育直播在线看时，更快抓住比赛脉络。</p>
+      </div>
+      <div class="grid g3" id="articleGrid">
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=700&q=80" alt="足球比赛战术跑位与球员配合场景" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <h3>中场压迫的得与失</h3>
+            <p>高位压迫能压缩对手出球空间，但也会让身后留下大片空当。观察两队中场的站位与回收速度，往往能提前判断比赛节奏。</p>
+            <div class="article-meta">
+              <span>2026-12-03 · 赛事观察</span>
+              <button class="like" data-count="128" aria-pressed="false">👍 <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=80" alt="篮球比赛中球员突破与投篮的瞬间" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <h3>末节决胜的三条线索</h3>
+            <p>轮换深度、罚球稳定性与失误控制，是末节拉开差距的常见因素。蜘蛛体育直播在线看的实时数据能帮助观众快速定位转折点。</p>
+            <div class="article-meta">
+              <span>2026-12-02 · 篮球分析</span>
+              <button class="like" data-count="96" aria-pressed="false">👍 <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=700&q=80" alt="网球场上球员发球瞬间与底线对抗" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <h3>硬地赛场的发球局博弈</h3>
+            <p>一发成功率与落点变化决定主动权的归属。留意关键分时的接发站位调整，往往能读懂选手的临场策略。</p>
+            <div class="article-meta">
+              <span>2026-12-01 · 网球技术</span>
+              <button class="like" data-count="74" aria-pressed="false">👍 <span>74</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div style="text-align:center;margin-top:2rem;">
+        <button class="btn ghost" id="shareBtn">分享本页给球友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section aria-label="观赛引导">
+    <div class="wrap">
+      <div class="band">
+        <h2>打开蜘蛛体育直播在线看，和全场一起沸腾</h2>
+        <p>不用安装任何插件，浏览器打开即可观看。收藏本页，随时回到今日赛程与热门直播间，跟上每一场焦点对决。</p>
+        <button class="btn" id="ctaBtn">收藏观赛入口</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap" style="max-width:900px;">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于蜘蛛体育直播在线看的常见疑问</h2>
+        <p>整理观众最关心的问题，帮助你更顺畅地使用平台观看赛事。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜘蛛体育直播在线看需要付费吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>平台提供公开赛事的基础观看服务，用户无需安装额外软件即可在浏览器中浏览赛程与进入直播间。部分专题内容会根据赛事版权与运营安排展示说明，具体以页面标注为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端观看直播画质如何？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>直播间采用自适应码率策略，会根据当前网络状况自动调节清晰度，在稳定网络下可呈现高清画质。建议在 Wi-Fi 环境下观看，以减少流量消耗并获得更连贯的画面体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以查看过去的比赛结果吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。赛事解读与赛程板块会持续更新比赛概况、比分走向与关键事件回顾，方便错过直播的观众快速了解结果与过程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何第一时间找到想看的赛事？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>通过赛程预告板块的项目筛选按钮，可以按足球、篮球、网球等分类快速定位赛事。热门直播区域也会优先展示当日焦点对决，减少查找步骤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看时出现卡顿怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可先检查网络连接是否稳定，尝试切换清晰度或刷新页面。若使用移动数据，建议切换到信号更强的位置；使用公共网络时，避开高峰时段通常能改善播放流畅度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-logo">蜘蛛体育直播在线看</span>
+        <p>专注体育赛事直播与观赛服务，覆盖足球、篮球、网球等热门项目，为体育迷提供清晰的赛程信息与流畅的观看体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#live">热门直播</a></li>
+          <li><a href="#schedule">赛程预告</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#insight">赛事解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门项目</h4>
+        <ul>
+          <li><a href="#live">足球直播</a></li>
+          <li><a href="#live">篮球直播</a></li>
+          <li><a href="#live">网球直播</a></li>
+          <li><a href="#live">综合赛事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">观看指南</a></li>
+          <li><a href="#faq">反馈建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 蜘蛛体育直播在线看 · 本站内容用于赛事信息展示与观赛服务说明</div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Schedule filter */
+  var chips = document.querySelectorAll('.chip');
+  var matches = document.querySelectorAll('#matchList .match');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-filter');
+      var visible = 0;
+      matches.forEach(function(m){
+        var show = (cat === 'all' || m.getAttribute('data-cat') === cat);
+        m.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* Like buttons */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢支持');
+      } else {
+        n -= 1;
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      }
+      btn.setAttribute('data-count', n);
+      span.textContent = n;
+    });
+  });
+
+  /* CTA collect */
+  var ctaBtn = document.getElementById('ctaBtn');
+  var collected = false;
+  ctaBtn.addEventListener('click', function(){
+    collected = !collected;
+    ctaBtn.textContent = collected ? '已收藏观赛入口' : '收藏观赛入口';
+    showToast(collected ? '已收藏，下次直接打开本页' : '已取消收藏');
+  });
+
+  /* Share */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给球友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
